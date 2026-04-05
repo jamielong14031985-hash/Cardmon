@@ -46,10 +46,6 @@ class _MainShellState extends State<MainShell> {
 
     if (!mounted) return;
 
-    setState(() {
-      _currentIndex = 1;
-    });
-
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text('${card.name} added to your Pokédex.'),
