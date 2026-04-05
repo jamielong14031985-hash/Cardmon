@@ -1,17 +1,49 @@
-# cardmon
+# CardMon
 
-A new Flutter project.
+CardMon is a Flutter app for searching Pokémon cards, viewing card details, and building your own Pokédex-style collection.
+
+## Features
+
+- Search Pokémon cards by name
+- View card images and details
+- Add cards to your Pokédex
+- Track your collection in-app
+- Built with Flutter
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+Make sure you have installed:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- A device emulator or physical device
+- VS Code or Android Studio
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Run the app
+
+    flutter pub get
+    flutter run
+
+## Quality Checks
+
+Run these before committing changes:
+
+    flutter analyze
+    flutter test
+
+## Project Structure
+
+    lib/
+      models/
+      providers/
+      screens/
+      services/
+      theme/
+      viewmodels/
+      widgets/
+
+## Notes
+
+This project uses Flutter and follows a simple Git workflow with GitHub for version control.
